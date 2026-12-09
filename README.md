@@ -1,6 +1,5 @@
 # ruid-check
 
-[![CI](https://github.com/bmak1111/ruid-check/actions/workflows/ci.yml/badge.svg)](https://github.com/bmak1111/ruid-check/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Tiny, **zero-dependency** Python library and CLI that validates Russian tax and
